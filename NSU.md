@@ -5,5 +5,5 @@
 <h1 align="center">Repository for NSU educational materials</h1>
 
 <p align="center">
-    <img src="https://github.com/BogdanKlimov11/NSU/assets/136115919/fcc9c870-d748-44b1-8c67-d82527592837" alt="NSU Logo" width=60% hight="auto">
+    <img src="https://github.com/BogdanKlimov11/NSU/assets/136115919/1d6913ee-4eb6-49b6-b3a0-e321b328698a" alt="NSU Logo" width=60% hight="auto">
 </p>
